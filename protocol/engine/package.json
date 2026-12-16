@@ -1,0 +1,22 @@
+{
+  "name": "imperion-engine",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "tsx --env-file-if-exists=.env src/main.ts",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "imperion-sdk": "*",
+    "better-sqlite3": "13.2.0",
+    "tsx": "4.23.15",
+    "viem": "2.58.10"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "9.6.0",
+    "@types/node": "24.19.4",
+    "typescript": "5.9.3",
+    "vitest": "4.1.12"
+  }
+}

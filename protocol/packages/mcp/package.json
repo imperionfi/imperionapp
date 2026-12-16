@@ -1,0 +1,43 @@
+{
+  "name": "imperion-mcp",
+  "version": "0.3.0",
+  "description": "MCP server for Imperion on Robinhood Chain: Morpho USDG rates, the rate curve, quotes to lock a rate or earn a fixed rate, rate caps and positions, with unsigned transactions.",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "imperion-mcp": "./dist/main.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "start": "node dist/main.js",
+    "build": "tsc -p tsconfig.build.json",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "prepublishOnly": "npm run build && npm test"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.32.2",
+    "imperion-sdk": "^0.3.0",
+    "viem": "2.58.10",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "24.19.4",
+    "typescript": "5.9.3",
+    "vitest": "4.1.12"
+  },
+  "keywords": [
+    "imperion",
+    "mcp",
+    "robinhood-chain",
+    "morpho",
+    "fixed-rate"
+  ],
+  "engines": {
+    "node": ">=20"
+  }
+}

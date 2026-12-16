@@ -1,0 +1,36 @@
+[profile.default]
+src = "src"
+out = "out"
+libs = ["lib"]
+test = "test"
+script = "script"
+solc = "0.8.26"
+evm_version = "cancun"
+optimizer = true
+optimizer_runs = 1
+via_ir = true
+bytecode_hash = "none"
+threads = 3
+fs_permissions = [{ access = "read", path = "./test/vectors" }, { access = "read-write", path = "./broadcast" }]
+remappings = [
+  "forge-std/=lib/forge-std/src/",
+  "v4-core/=lib/v4-periphery/lib/v4-core/src/",
+  "@uniswap/v4-core/=lib/v4-periphery/lib/v4-core/",
+  "@openzeppelin/=lib/v4-periphery/lib/v4-core/lib/openzeppelin-contracts/",
+  "solmate/=lib/v4-periphery/lib/v4-core/lib/solmate/",
+]
+gas_limit = "3000000000"
+
+[fuzz]
+runs = 512
+
+[invariant]
+runs = 64
+depth = 80
+fail_on_revert = false
+
+[fmt]
+line_length = 120
+
+[lint]
+lint_on_build = false

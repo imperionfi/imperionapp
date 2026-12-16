@@ -1,0 +1,19 @@
+node_modules/
+.next/
+out/
+dist/
+cache/
+*.log
+*.tsbuildinfo
+next-env.d.ts
+.DS_Store
+*.pem
+*.sqlite*
+
+# secrets and what the server saves
+.env
+.env.*
+!.env.example
+web/data/
+protocol/engine/data/
+protocol/contracts/lib/
